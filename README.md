@@ -1,7 +1,7 @@
 <h1>Hi, I'm Julius 👋</h1>
 
 <p align="center">
-  <img src="assets/workbench-overview.jpg" width="720" alt="My workbench with the 3D printer and the drone">
+  <img src="workbench-overview.jpg" width="720" alt="My workbench with the 3D printer and the drone">
   <br><sub><b>Welcome to my workbench</b>, where my hobby and my studies are put into practice.</sub>
 </p>
 
@@ -9,7 +9,7 @@
 
 Right now I'm prototyping a 199 g version of my bachelor drone with a 3D-printed frame, and building a camera station that inspects every printed part before it goes on the drone.
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · 📍 Delft, the Netherlands
+[LinkedIn](https://www.linkedin.com/in/julius-wijnen-48644324b) · 📍 the Netherlands
 
 ---
 
@@ -18,7 +18,7 @@ Right now I'm prototyping a 199 g version of my bachelor drone with a 3D-printed
 A 199 g drone (design mass) with a one-piece 3D-printed PLA frame, sized with my own Python tool, plus an automated inspection station that decides *good* or *reject* for each printed part.
 
 <p align="center">
-  <img src="assets/drone-frame-v2.jpg" width="420" alt="Printed frame v2 with four motors and props fitted">
+  <img src="drone-frame-v2.jpg" width="420" alt="Printed frame v2 with four motors and props fitted">
 </p>
 
 **What happened so far**
@@ -31,9 +31,9 @@ A 199 g drone (design mass) with a one-piece 3D-printed PLA frame, sized with my
 
 <table>
   <tr>
-    <td align="center"><img src="assets/coupon-plate.png" width="260" alt="Build plate with numbered motor-mount coupons"><br><sub>Test batch: three hole sizes, every plate position recorded</sub></td>
-    <td align="center"><img src="assets/bridge-sag.jpg" width="200" alt="Sagging bridge under the frame deck"><br><sub>A real defect: bridge sag under the deck. Root cause in progress</sub></td>
-    <td align="center"><img src="assets/drone-top.jpg" width="200" alt="Frame v2 from above with motors and props"><br><sub>Frame v2 test-fitted with motors and props</sub></td>
+    <td align="center"><img src="coupon-plate.png" width="260" alt="Build plate with numbered motor-mount coupons"><br><sub>Test batch: three hole sizes, every plate position recorded</sub></td>
+    <td align="center"><img src="bridge-sag.jpg" width="200" alt="Sagging bridge under the frame deck"><br><sub>A real defect: bridge sag under the deck. Root cause in progress</sub></td>
+    <td align="center"><img src="drone-top.jpg" width="200" alt="Frame v2 from above with motors and props"><br><sub>Frame v2 test-fitted with motors and props</sub></td>
   </tr>
 </table>
 
@@ -61,4 +61,3 @@ Python · Autodesk Fusion · CATIA V5 · Bambu Lab A1 (FDM) · Raspberry Pi 5 ·
 - [ ] Electronics in, first hover
 
 <sub>Progress is logged in the [sub250-drone](https://github.com/juliuswnn/sub250-drone) repo.</sub>
-
