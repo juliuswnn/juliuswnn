@@ -27,8 +27,7 @@ A 199 g drone (design mass) with a one-piece 3D-printed PLA frame, sized with my
 - 🖨️ **Tested a small part before printing the big one.** The motor's spec sheet said "9 × 9 mm" bolt pattern. My first test coupon didn't fit; measuring showed the 9 mm is the *diagonal*. Fixed in CAD before printing the frame.
 - ⚖️ **Frame v1 weighed 34 g** against a 65 g budget. Frame v2 got stronger arms after I found the print was not solid, as my calculation had assumed.
 - 🎯 **Even with the right pattern, printed holes don't always come out the same diameter.** So I wrote an AI pipeline that fine-tunes a YOLO detector (CNN) to identify and classify print defects, with its threshold set to miss as few defects as possible.
-- 🔍 **Now:** building the automated inspection station around it (Raspberry Pi 5 + camera), and measuring a batch of numbered test coupons for process capability (Cp/Cpk, Gage R&R).
-
+- 🔍 **Now:** the pipeline code is done and unit-tested: one photo per coupon → PASS / REJECT / DOUBT. Next: building the station around it (Raspberry Pi 5 + camera), and measuring a batch of numbered test coupons for process capability (Cp/Cpk, Gage R&R).
 <table>
   <tr>
     <td align="center"><img src="coupon-plate.png" width="260" alt="Build plate with numbered motor-mount coupons"><br><sub>Test batch: three hole sizes, every plate position recorded</sub></td>
@@ -36,7 +35,12 @@ A 199 g drone (design mass) with a one-piece 3D-printed PLA frame, sized with my
     <td align="center"><img src="drone-top.jpg" width="200" alt="Frame v2 from above with motors and props"><br><sub>Frame v2 test-fitted with motors and props</sub></td>
   </tr>
 </table>
-
+<p align="center">
+  <a href="https://github.com/juliuswnn/sub250-drone#detector-code-diagrams">
+    <img src="https://raw.githubusercontent.com/juliuswnn/sub250-drone/main/img/detector_function_layout.png" width="600" alt="How the inspection code fits together">
+  </a>
+  <br><sub>How the inspection code fits together (step-by-step version in the repo)</sub>
+</p>
 ---
 
 ### 📂 Featured projects
@@ -55,7 +59,7 @@ Python · Autodesk Fusion · CATIA V5 · Bambu Lab A1 (FDM) · Raspberry Pi 5 ·
 ---
 
 ### 📅 Next up
-
+- [x] Inspection pipeline written and tested
 - [ ] Inspection station built and the first real images labelled
 - [ ] Capability results for the coupon batch
 - [ ] Electronics in, first hover
