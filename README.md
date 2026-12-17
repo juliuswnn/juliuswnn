@@ -5,7 +5,7 @@
   <br><sub><b>Welcome to my workbench</b>, where my hobby and my studies are put into practice.</sub>
 </p>
 
-**MSc Aerospace Engineering student at TU Delft.** I build things that fly, and the tools that check whether they are good enough to fly.
+**MSc Aerospace Engineering student at TU Delft.** Enthusiastic about aerospace, and I love tinkering with technology. On my workbench I put my studies into practice: design it, build it, and test whether it really works.
 
 Right now I'm prototyping a 199 g version of my bachelor drone with a 3D-printed frame, and building a camera station that inspects every printed part before it goes on the drone.
 
